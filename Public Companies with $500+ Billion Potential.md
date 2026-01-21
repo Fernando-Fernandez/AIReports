@@ -11,26 +11,26 @@ The analysis synthesizes insights from multiple intelligence sources (**OpenAI, 
 
 | Ticker | Company Name | Sector | Market Cap (B) [1] | Moonshot Scenario (Path to $500B+) | P($500B+) [2] |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CRSP** | CRISPR Therapeutics AG | Synthetic Biology | $5.06 | Scalable gene-editing platform; multiple blockbuster indications; durable IP moat. | ~0.07 |
-| **SYM** | Symbotic Inc. | Warehouse Automation | $35.62* | Warehouse automation becomes critical infrastructure; software + robotics compounding. | ~0.04 |
-| **S** | SentinelOne, Inc. | Cybersecurity | $4.60 | Security platform consolidation; AI-native endpoint-to-cloud; winner-take-most dynamics. | ~0.02 |
-| **PL** | Planet Labs PBC | Space Infrastructure | $8.31 | "Earth data layer" + analytics; defense + climate + supply-chain recurring SaaS revenue. | ~0.02 |
-| **SMR** | NuScale Power Corp. | Advanced Nuclear | $5.27 | SMRs become standardized, mass-produced; grid + data center baseload demand. | ~0.015 |
-| **TXG** | 10x Genomics, Inc. | Life Sciences Tooling | $2.81 | Core tooling platform for single-cell/spatial biology; consumables flywheel. | ~0.02 |
-| **BEAM** | Beam Therapeutics Inc. | Synthetic Biology | $3.14 | Base editing unlocks safer/more precise therapies; platform-like iteration speed. | ~0.02 |
-| **RXRX** | Recursion Pharma | Biotech/AI | $2.34 | Industrialized drug discovery (data + automation + models); high-ROI pipeline. | ~0.015 |
-| **ACHR** | Archer Aviation Inc. | Urban Air Mobility | $6.03 | Dominates the $9T eVTOL market by 2050; establishes a global air taxi network. | ~0.01 |
-| **PCVX** | Vaxcyte, Inc. | Biotechnology | $6.52 | Revolutionizes the $10B+ pneumococcal vaccine market; broad pipeline success. | ~0.015 |
-| **GRAL** | GRAIL, Inc. | Diagnostics | $3.91 | Standardizes early multi-cancer detection; shifts the $100B oncology paradigm. | ~0.01 |
-| **RGTI** | Rigetti Computing, Inc. | Quantum Computing | $8.46 | Achieves "quantum advantage" and becomes the leading full-stack quantum provider. | ~0.01 |
-| **QBTS** | D-Wave Quantum Inc. | Quantum Computing | $9.86 | Dominates quantum annealing for optimization; first to broad commercial utility. | ~0.008 |
-| **LUNR** | Intuitive Machines, Inc. | Space Infrastructure | $2.73 | Primary contractor for lunar logistics; owns the "delivery routes" to the Moon. | ~0.005 |
-| **RDW** | Redwire Corporation | Space Infrastructure | $1.66 | Becomes the "Caterpillar" of the solar system; dominates in-orbit manufacturing. | ~0.005 |
-| **SOUN** | SoundHound AI, Inc. | Voice AI | $4.29 | Dominates voice interfaces in IoT and automotive; scales like early Siri providers. | ~0.008 |
-| **QS** | QuantumScape Corp. | Energy Storage | $6.39 | Solid-state battery breakthrough; becomes the primary supplier for the global EV industry. | ~0.005 |
-| **PATH** | UiPath, Inc. | Enterprise AI | $7.48 | Global operating system for automated knowledge work; AI + RPA integration. | ~0.01 |
-| **DNA** | Ginkgo Bioworks | Synthetic Biology | $0.56 | Becomes the "AWS of Biology," designing organisms for every major industry. | <0.01 |
-| **NRGV** | Energy Vault Holdings | Energy Storage | $0.87 | Gravity-based storage becomes essential for grid stability in a renewable world. | <0.01 |
+| [**CRSP**](https://finance.yahoo.com/quote/CRSP/) | CRISPR Therapeutics AG | Synthetic Biology | $5.06 | Scalable gene-editing platform; multiple blockbuster indications; durable IP moat. | ~0.07 |
+| [**SYM**](https://finance.yahoo.com/quote/SYM/) | Symbotic Inc. | Warehouse Automation | $35.62* | Warehouse automation becomes critical infrastructure; software + robotics compounding. | ~0.04 |
+| [**S**](https://finance.yahoo.com/quote/S/) | SentinelOne, Inc. | Cybersecurity | $4.60 | Security platform consolidation; AI-native endpoint-to-cloud; winner-take-most dynamics. | ~0.02 |
+| [**PL**](https://finance.yahoo.com/quote/PL/) | Planet Labs PBC | Space Infrastructure | $8.31 | "Earth data layer" + analytics; defense + climate + supply-chain recurring SaaS revenue. | ~0.02 |
+| [**SMR**](https://finance.yahoo.com/quote/SMR/) | NuScale Power Corp. | Advanced Nuclear | $5.27 | SMRs become standardized, mass-produced; grid + data center baseload demand. | ~0.015 |
+| [**TXG**](https://finance.yahoo.com/quote/TXG/) | 10x Genomics, Inc. | Life Sciences Tooling | $2.81 | Core tooling platform for single-cell/spatial biology; consumables flywheel. | ~0.02 |
+| [**BEAM**](https://finance.yahoo.com/quote/BEAM/) | Beam Therapeutics Inc. | Synthetic Biology | $3.14 | Base editing unlocks safer/more precise therapies; platform-like iteration speed. | ~0.02 |
+| [**RXRX**](https://finance.yahoo.com/quote/RXRX/) | Recursion Pharma | Biotech/AI | $2.34 | Industrialized drug discovery (data + automation + models); high-ROI pipeline. | ~0.015 |
+| [**ACHR**](https://finance.yahoo.com/quote/ACHR/) | Archer Aviation Inc. | Urban Air Mobility | $6.03 | Dominates the $9T eVTOL market by 2050; establishes a global air taxi network. | ~0.01 |
+| [**PCVX**](https://finance.yahoo.com/quote/PCVX/) | Vaxcyte, Inc. | Biotechnology | $6.52 | Revolutionizes the $10B+ pneumococcal vaccine market; broad pipeline success. | ~0.015 |
+| [**GRAL**](https://finance.yahoo.com/quote/GRAL/) | GRAIL, Inc. | Diagnostics | $3.91 | Standardizes early multi-cancer detection; shifts the $100B oncology paradigm. | ~0.01 |
+| [**RGTI**](https://finance.yahoo.com/quote/RGTI/) | Rigetti Computing, Inc. | Quantum Computing | $8.46 | Achieves "quantum advantage" and becomes the leading full-stack quantum provider. | ~0.01 |
+| [**QBTS**](https://finance.yahoo.com/quote/QBTS/) | D-Wave Quantum Inc. | Quantum Computing | $9.86 | Dominates quantum annealing for optimization; first to broad commercial utility. | ~0.008 |
+| [**LUNR**](https://finance.yahoo.com/quote/LUNR/) | Intuitive Machines, Inc. | Space Infrastructure | $2.73 | Primary contractor for lunar logistics; owns the "delivery routes" to the Moon. | ~0.005 |
+| [**RDW**](https://finance.yahoo.com/quote/RDW/) | Redwire Corporation | Space Infrastructure | $1.66 | Becomes the "Caterpillar" of the solar system; dominates in-orbit manufacturing. | ~0.005 |
+| [**SOUN**](https://finance.yahoo.com/quote/SOUN/) | SoundHound AI, Inc. | Voice AI | $4.29 | Dominates voice interfaces in IoT and automotive; scales like early Siri providers. | ~0.008 |
+| [**QS**](https://finance.yahoo.com/quote/QS/) | QuantumScape Corp. | Energy Storage | $6.39 | Solid-state battery breakthrough; becomes the primary supplier for the global EV industry. | ~0.005 |
+| [**PATH**](https://finance.yahoo.com/quote/PATH/) | UiPath, Inc. | Enterprise AI | $7.48 | Global operating system for automated knowledge work; AI + RPA integration. | ~0.01 |
+| [**DNA**](https://finance.yahoo.com/quote/DNA/) | Ginkgo Bioworks | Synthetic Biology | $0.56 | Becomes the "AWS of Biology," designing organisms for every major industry. | <0.01 |
+| [**NRGV**](https://finance.yahoo.com/quote/NRGV/) | Energy Vault Holdings | Energy Storage | $0.87 | Gravity-based storage becomes essential for grid stability in a renewable world. | <0.01 |
 
 *\*Note: Symbotic's market cap has grown significantly recently, but remains a core "conceivable path" candidate.*
 
